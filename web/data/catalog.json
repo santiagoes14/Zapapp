@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T13:53:24.747189-03:00",
-  "updated_label": "02/12/2026 13:53 hs (ART)",
+  "updated_at": "2026-12-03T13:51:55.249488-03:00",
+  "updated_label": "03/12/2026 13:51 hs (ART)",
   "target_size_summary": "47.5 AR / 14 US / 32 cm",
   "google_sheet_url": "https://docs.google.com/spreadsheets/d/1N4dcWUyGMFaQoEc11MqkssHpMsRdoEbx-sAXgRcV7Es",
   "sync_source": "local_fallback",
@@ -9,7 +9,7 @@
     "new_today": 1,
     "restocks_today": 0,
     "stores_total": 15,
-    "stores_ok": 15
+    "stores_ok": 14
   },
   "stores": [
     {
@@ -21,10 +21,10 @@
       "brands": [
         "Nike"
       ],
-      "count": 1,
-      "status": "ok",
-      "error": null,
-      "elapsed_sec": 1.4
+      "count": 0,
+      "status": "error",
+      "error": "HTTP 403 al consultar API VTEX",
+      "elapsed_sec": 0.3
     },
     {
       "id": "newsport",
@@ -36,10 +36,10 @@
         "Nike",
         "Jordan"
       ],
-      "count": 0,
+      "count": 1,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 15.1
+      "elapsed_sec": 13.2
     },
     {
       "id": "new-balance",
@@ -53,7 +53,7 @@
       "count": 1,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 1.2
+      "elapsed_sec": 0.8
     },
     {
       "id": "fuencarral",
@@ -68,7 +68,7 @@
       "count": 2,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 15.1
+      "elapsed_sec": 13.7
     },
     {
       "id": "cero26",
@@ -83,7 +83,7 @@
       "count": 2,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 19.4
+      "elapsed_sec": 20.3
     },
     {
       "id": "sport78",
@@ -97,7 +97,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 0.3
+      "elapsed_sec": 0.4
     },
     {
       "id": "fluid",
@@ -111,7 +111,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 0.3
+      "elapsed_sec": 0.0
     },
     {
       "id": "dionysos",
@@ -125,7 +125,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 0.3
+      "elapsed_sec": 0.2
     },
     {
       "id": "dash",
@@ -141,7 +141,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 12.8
+      "elapsed_sec": 11.9
     },
     {
       "id": "sporting",
@@ -155,7 +155,7 @@
       "count": 1,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 5.4
+      "elapsed_sec": 6.9
     },
     {
       "id": "solo-urbano",
@@ -197,7 +197,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 8.0
+      "elapsed_sec": 9.6
     },
     {
       "id": "drifters",
@@ -211,7 +211,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 1.5
+      "elapsed_sec": 1.4
     },
     {
       "id": "grid",
@@ -225,26 +225,26 @@
       "count": 1,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 11.9
+      "elapsed_sec": 13.8
     }
   ],
   "products": [
     {
-      "id": "nike-ar::4",
-      "store_id": "nike-ar",
-      "store_name": "Nike Argentina",
-      "name": "Nike Air Force 1 '07",
-      "brand": "Nike Sportswear",
-      "price": 259999.0,
+      "id": "newsport::55572",
+      "store_id": "newsport",
+      "store_name": "NewSport",
+      "name": "Zapatillas Nike Initiator Hombre",
+      "brand": "NIKE",
+      "price": 209999.0,
       "list_price": null,
       "currency": "ARS",
-      "size_label": "14",
-      "stock": 10,
-      "stock_text": "10 u. disponibles",
-      "image": "https://nikearprod.vteximg.com.br/arquivos/ids/155425/CW2288_111_A_PREM-hei-3144-wid-3144-fmt.jpg?v=639287902413900000",
-      "url": "https://www.nike.com.ar/nike-air-force-1--07-cw2288-111/p",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "size_label": "47,5",
+      "stock": 1,
+      "stock_text": "1 u. disponibles",
+      "image": "https://newsport.vteximg.com.br/arquivos/ids/21644101/394055100-A.jpg?v=639306898895170000",
+      "url": "https://www.newsport.com.ar/zapatillas-nike-initiator-hombre-394055100/p",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "badge": "NUEVO_HOY",
       "price_drop": false
     },
@@ -263,7 +263,7 @@
       "image": "https://www.newbalance.com.ar/on/demandware.static/-/Sites-siteCatalog_NBEU/default/dw921a7153/new_images/N1T000045/N1T000045080031/N1T000045080031-1.jpeg",
       "url": "https://www.newbalance.com.ar/hombre-zapatillas-N1T000045140031.html",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "badge": null,
       "price_drop": false
     },
@@ -282,7 +282,7 @@
       "image": "https://sporting.vteximg.com.br/arquivos/ids/3390798/FZ5486101-000-1.jpg?v=639307077256430000",
       "url": "https://www.sporting.com.ar/zapatillas-urbanas-nike-air-max-excee-de-hombre-fz5486101-000/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "badge": null,
       "price_drop": false
     },
@@ -301,7 +301,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/9703855/CW2288111-A.jpg?v=637661077512170000",
       "url": "https://www.tiendafuencarral.com.ar/zapatillas-hombre-air-force-1-07-cw2288111/p",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "badge": null,
       "price_drop": false
     },
@@ -320,7 +320,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/9703855/CW2288111-A.jpg?v=637661077512170000",
       "url": "https://www.cero26.com.ar/zapatillas-hombre-air-force-1-07-cw2288111/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "badge": null,
       "price_drop": false
     },
@@ -339,7 +339,7 @@
       "image": "https://essential.vteximg.com.br/arquivos/ids/3391081/328-1271_1.jpg.jpg?v=639318074533100000",
       "url": "https://www.grid.com.ar/zapatillas-nike-sportswear-air-force-1-low-moda-unisex-3281271/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "badge": null,
       "price_drop": false
     },
@@ -358,7 +358,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/20029505/FZ3055100-A.jpg?v=638758313219030000",
       "url": "https://www.tiendafuencarral.com.ar/zapatillas-nike-air-more-uptempo-low-hombre-fz3055100/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "badge": null,
       "price_drop": false
     },
@@ -377,7 +377,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/20029505/FZ3055100-A.jpg?v=638758313219030000",
       "url": "https://www.cero26.com.ar/zapatillas-nike-air-more-uptempo-low-hombre-fz3055100/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "badge": null,
       "price_drop": false
     }
