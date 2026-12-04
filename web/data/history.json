@@ -1,7 +1,7 @@
 {
   "new-balance::N1T000045140031": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 164849.0,
     "name": "1300 Waterproof 4E",
     "store_name": "New Balance"
@@ -15,35 +15,35 @@
   },
   "fuencarral::56806": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 369999.0,
     "name": "Zapatillas Nike Air More Uptempo Low Hombre",
     "store_name": "Fuencarral"
   },
   "cero26::17392": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 249999.0,
     "name": "Zapatillas Nike Air Force 1 07 Hombre",
     "store_name": "Cero 26"
   },
   "cero26::56806": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 369999.0,
     "name": "Zapatillas Nike Air More Uptempo Low Hombre",
     "store_name": "Cero 26"
   },
   "sporting::72718": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 229999.0,
     "name": "Zapatillas Urbanas Nike Air Max Excee de Hombre",
     "store_name": "Sporting"
   },
   "grid::56530": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 289999.0,
     "name": "ZAPATILLAS NIKE SPORTSWEAR AIR FORCE 1 LOW UNISEX",
     "store_name": "Grid"
@@ -57,7 +57,7 @@
   },
   "fuencarral::17392": {
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 249999.0,
     "name": "Zapatillas Nike Air Force 1 07 Hombre",
     "store_name": "Fuencarral"
@@ -71,9 +71,30 @@
   },
   "newsport::55572": {
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "last_price": 209999.0,
     "name": "Zapatillas Nike Initiator Hombre",
     "store_name": "NewSport"
+  },
+  "solo-urbano::zapatillas-nike-air-force-1-07-blanca-3.html": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "last_price": 259999.0,
+    "name": "Zapatillas Nike Air Force 1 '07 Blanca",
+    "store_name": "Solo Urbano"
+  },
+  "solo-urbano::zapatillas-nike-dunk-retro-blanca.html": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "last_price": 259999.0,
+    "name": "Zapatillas Nike Dunk Retro Blanca",
+    "store_name": "Solo Urbano"
+  },
+  "solo-urbano::zapatillas-nike-air-jordan-1-low-golf-blanca.html": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "last_price": 299999.0,
+    "name": "Zapatillas Nike Air Jordan 1 Low Golf Blanca",
+    "store_name": "Solo Urbano"
   }
 }
