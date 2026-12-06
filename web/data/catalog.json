@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-05T12:35:50.138803-03:00",
-  "updated_label": "05/12/2026 12:35 hs (ART)",
+  "updated_at": "2026-12-06T12:35:26.071136-03:00",
+  "updated_label": "06/12/2026 12:35 hs (ART)",
   "target_size_summary": "47.5 AR / 14 US / 32 cm",
   "google_sheet_url": "https://docs.google.com/spreadsheets/d/1N4dcWUyGMFaQoEc11MqkssHpMsRdoEbx-sAXgRcV7Es",
   "sync_source": "local_fallback",
   "summary": {
-    "total_products": 11,
-    "new_today": 1,
+    "total_products": 10,
+    "new_today": 0,
     "restocks_today": 0,
     "stores_total": 15,
     "stores_ok": 14
@@ -24,7 +24,7 @@
       "count": 0,
       "status": "error",
       "error": "HTTP 403 al consultar API VTEX",
-      "elapsed_sec": 0.2
+      "elapsed_sec": 0.3
     },
     {
       "id": "newsport",
@@ -39,7 +39,7 @@
       "count": 1,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 17.9
+      "elapsed_sec": 12.6
     },
     {
       "id": "new-balance",
@@ -53,7 +53,7 @@
       "count": 1,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 1.0
+      "elapsed_sec": 1.1
     },
     {
       "id": "fuencarral",
@@ -68,7 +68,7 @@
       "count": 2,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 13.2
+      "elapsed_sec": 18.2
     },
     {
       "id": "cero26",
@@ -83,7 +83,7 @@
       "count": 2,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 23.0
+      "elapsed_sec": 23.5
     },
     {
       "id": "sport78",
@@ -111,7 +111,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 0.0
+      "elapsed_sec": 0.2
     },
     {
       "id": "dionysos",
@@ -141,7 +141,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 11.8
+      "elapsed_sec": 12.5
     },
     {
       "id": "sporting",
@@ -155,7 +155,7 @@
       "count": 1,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 6.1
+      "elapsed_sec": 6.3
     },
     {
       "id": "solo-urbano",
@@ -166,10 +166,10 @@
       "brands": [
         "Nike"
       ],
-      "count": 4,
+      "count": 3,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 6.9
+      "elapsed_sec": 6.5
     },
     {
       "id": "stock-center",
@@ -197,7 +197,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 10.3
+      "elapsed_sec": 9.6
     },
     {
       "id": "drifters",
@@ -211,7 +211,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 1.7
+      "elapsed_sec": 1.4
     },
     {
       "id": "grid",
@@ -225,7 +225,7 @@
       "count": 0,
       "status": "ok",
       "error": null,
-      "elapsed_sec": 15.0
+      "elapsed_sec": 11.9
     }
   ],
   "products": [
@@ -244,8 +244,8 @@
       "image": "https://www-cdn3.solodeportes.com.ar/media/catalog/product/z/a/zapatillas-nike-court-vision-low-blanca-2-510010dh2987117-1.jpg?width=240&height=240&store=solourbano&image-type=small_image",
       "url": "https://www.solourbano.com/zapatillas-nike-court-vision-low-blanca-2.html",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "badge": "NUEVO_HOY",
+      "last_seen": "2026-12-06",
+      "badge": null,
       "price_drop": false
     },
     {
@@ -263,7 +263,7 @@
       "image": "https://www.newbalance.com.ar/on/demandware.static/-/Sites-siteCatalog_NBEU/default/dw921a7153/new_images/N1T000045/N1T000045080031/N1T000045080031-1.jpeg",
       "url": "https://www.newbalance.com.ar/hombre-zapatillas-N1T000045140031.html",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -282,7 +282,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/21644101/394055100-A.jpg?v=639306898895170000",
       "url": "https://www.newsport.com.ar/zapatillas-nike-initiator-hombre-394055100/p",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -301,7 +301,7 @@
       "image": "https://sporting.vteximg.com.br/arquivos/ids/3390798/FZ5486101-000-1.jpg?v=639307077256430000",
       "url": "https://www.sporting.com.ar/zapatillas-urbanas-nike-air-max-excee-de-hombre-fz5486101-000/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -320,7 +320,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/9703855/CW2288111-A.jpg?v=637661077512170000",
       "url": "https://www.tiendafuencarral.com.ar/zapatillas-hombre-air-force-1-07-cw2288111/p",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -339,7 +339,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/9703855/CW2288111-A.jpg?v=637661077512170000",
       "url": "https://www.cero26.com.ar/zapatillas-hombre-air-force-1-07-cw2288111/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -358,7 +358,7 @@
       "image": "https://www-cdn3.solodeportes.com.ar/media/catalog/product/z/a/zapatillas-nike-air-force-1-07-blanca-3-510010iv5732100-1.jpg?width=240&height=240&store=solourbano&image-type=small_image",
       "url": "https://www.solourbano.com/zapatillas-nike-air-force-1-07-blanca-3.html",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -377,26 +377,7 @@
       "image": "https://www-cdn3.solodeportes.com.ar/media/catalog/product/z/a/zapatillas-nike-dunk-retro-blanca-510010hf5441100-1.jpg?width=240&height=240&store=solourbano&image-type=small_image",
       "url": "https://www.solourbano.com/zapatillas-nike-dunk-retro-blanca.html",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "badge": null,
-      "price_drop": false
-    },
-    {
-      "id": "solo-urbano::zapatillas-nike-air-jordan-1-low-golf-blanca.html",
-      "store_id": "solo-urbano",
-      "store_name": "Solo Urbano",
-      "name": "Zapatillas Nike Air Jordan 1 Low Golf Blanca",
-      "brand": "Nike",
-      "price": 299999.0,
-      "list_price": null,
-      "currency": "ARS",
-      "size_label": "47.5",
-      "stock": null,
-      "stock_text": "En stock",
-      "image": "https://www-cdn3.solodeportes.com.ar/media/catalog/product/z/a/zapatillas-nike-air-jordan-1-low-golf-blanca-510010DD9315117-1.jpg?width=240&height=240&store=solourbano&image-type=small_image",
-      "url": "https://www.solourbano.com/zapatillas-nike-air-jordan-1-low-golf-blanca.html",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -415,7 +396,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/20029505/FZ3055100-A.jpg?v=638758313219030000",
       "url": "https://www.tiendafuencarral.com.ar/zapatillas-nike-air-more-uptempo-low-hombre-fz3055100/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     },
@@ -434,7 +415,7 @@
       "image": "https://newsport.vteximg.com.br/arquivos/ids/20029505/FZ3055100-A.jpg?v=638758313219030000",
       "url": "https://www.cero26.com.ar/zapatillas-nike-air-more-uptempo-low-hombre-fz3055100/p",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "badge": null,
       "price_drop": false
     }
